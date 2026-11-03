@@ -37,6 +37,6 @@ for cat in categories:
     else:
        questions=pd.concat([questions, df], axis=0)
     
-questions.to_csv("questions.csv", encode='utf-8')
+questions.to_csv("questions.csv", encoding='utf-8')
 print(questions.head())
 

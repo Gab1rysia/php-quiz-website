@@ -1,0 +1,201 @@
+,text,correctAnswer,incorrectAnswers,category
+0,"Kto jest autorem zbioru opowiadań ""Delicate Edible Birds""?",Lauren Groff,"['Alice Munro', 'Jhumpa Lahiri', 'Karen Russell']",books
+1,"Kto jest autorem poematu ""Rycerz w tygrysiej skórze""?",Szota Rustaweli,"['Ilia Czawczawadze', 'Waża Pszawela', 'Galaktion Tabidze']",books
+2,"Kto jest autorem komiksu ""An Eye for Detail""?",Don Rosa,"['Carl Barks', 'Stan Lee', 'Alan Moore']",books
+3,"Kto jest autorką książki ""Desert of the Heart""?",Jane Rule,"['Sarah Waters', 'Radclyffe Hall', 'Rita Mae Brown']",books
+4,"W jakim języku napisano ""Barę""?",Kannada,"['Telugu', 'Malajalam', 'Tamilski']",books
+5,Kto był współautorem pierwszej wydanej powieści Neila Gaimana?,Terry Pratchett,"['Alan Moore', 'Douglas Adams', 'Dave McKean']",books
+6,"W którym roku wydano drugą książkę z serii ""Gra Endera""?",1986,"['1985', '1988', '1990']",books
+7,"Która książka z serii ""Harry Potter"" została wydana w 2000 roku?",Harry Potter i Czara Ognia,"['Harry Potter i więzień Azkabanu', 'Harry Potter i Zakon Feniksa', 'Harry Potter i Komnata Tajemnic']",books
+8,Którą serię książek napisał C.S. Lewis?,Opowieści z Narnii,"['Władca Pierścieni', 'Harry Potter', 'Mroczne materie']",books
+9,W jakim kraju mieszkał Saki?,Wielka Brytania,"['Stany Zjednoczone', 'Francja', 'Australia']",books
+0,"Kto jest właścicielem gazety ""The Fresno Bee""?",The McClatchy Company,"['Gannett Co., Inc.', 'The New York Times Company', 'News Corp']",general-knowledge
+1,Kto jest właścicielem destylarni Lagavulin?,Diageo,"['Pernod Ricard', 'Beam Suntory', 'Brown-Forman']",general-knowledge
+2,Kto jest właścicielem Beasley Coliseum?,Washington State University,"['University of Washington', 'University of Idaho', 'Oregon State University']",general-knowledge
+3,Która sieć restauracji ma w ofercie kanapkę McRib?,McDonald's,"['Burger King', ""Wendy's"", 'KFC']",general-knowledge
+4,"Która firma produkuje whisky ""Rowson's Reserve""?",Diageo,"['Pernod Ricard', 'Brown-Forman', 'Beam Suntory']",general-knowledge
+5,W jakim mieście założono Ayala Corporation?,Manila,"['Quezon City', 'Makati', 'Cebu City']",general-knowledge
+6,Jakie podarunki zapewnia akcja Toys for Tots?,nowe zabawki,"['używana odzież', 'dotacje pieniężne', 'żywność z długim terminem przydatności']",general-knowledge
+7,Od nazwy miasta w którym stanie pochodzi ser Colby?,Wisconsin,"['Vermont', 'Kalifornia', 'Nowy Jork']",general-knowledge
+8,"Jaki główny język urzędowy łączy Senegal, Monako, Luksemburg, Haiti i Madagaskar?",francuski,"['hiszpański', 'angielski', 'wszystkie wymienione']",general-knowledge
+9,Jakie pochodzące z łaciny słowo oznacza wyrzucenie kogoś lub czegoś przez okno?,defenestracja,"['sylvan', 'peloton', 'homunculus']",general-knowledge
+0,"W którym kraju powstał film ""The Good Times Kid""?",Stany Zjednoczone,"['Wielka Brytania', 'Kanada', 'Australia']",film
+1,W jakim filmie po raz pierwszy w napisach końcowych wymieniono Clinta Eastwooda?,Francis in the Navy,"['A Fistful of Dollars (Za garść dolarów)', 'Rawhide', 'The Good, the Bad and the Ugly (Dobry, zły i brzydki)']",film
+2,Za który film Tom Hanks otrzymał swoją pierwszą nominację do Oscara dla najlepszego aktora pierwszoplanowego?,Big,"['Philadelphia (Filadelfia)', 'Forrest Gump', 'Cast Away (Poza światem)']",film
+3,Który film zdobył Oscara dla najlepszego filmu w 1983 roku?,Gandhi,"['E.T. the Extra-Terrestrial (E.T.)', 'Tootsie', 'Missing (Zaginiony)']",film
+4,W którym roku Quentin Tarantino zdobył swojego pierwszego Oscara?,1995,"['1993', '1997', '2003']",film
+5,"W którym roku odbyła się premiera pierwszego filmu z serii ""Star Trek""?",1979,"['1977', '1980', '1982']",film
+6,"Gdzie kręcono film ""Bullet for a Badman""?",Zion National Park,"['Grand Canyon National Park', 'Monument Valley', 'Death Valley National Park']",film
+7,"Jakie jedzenie znajduje Chuck Noland w jednej z paczek z rozbitego samolotu w filmie ""Cast Away (Poza światem)""?",Czekoladki,"['Żelki', 'Migdały', 'Odżywki białkowe']",film
+8,"W czasie swojego przymusowego pobytu w Korei Północnej reżyser Shin Sang-ok, pod okiem producenta wykonawczego Kim Dzong Ila, stworzył siedem filmów. Jeden z nich był horrorem z potworem w roli głównej, przypominającym serię o Godzilli. Jak brzmi jego tytuł?",Pulgasari,"['Varan', 'Yongari', 'Gorath']",film
+9,"Jak brzmi pseudonim superbohaterski Adriana Veidta w filmie ""Watchmen (Strażnicy)""?",Ozymandias,"['The Pharaoh', 'The Egyptian', 'King Tut']",film
+0,Jaki rodzaj muzyki gra Kelly Jones?,rock,"['jazz', 'muzyka klasyczna', 'heavy metal']",music
+1,Jaki rodzaj muzyki wykonuje David O'List?,rock,"['muzyka klasyczna', 'jazz', 'muzyka elektroniczna']",music
+2,"Kto wykonał utwór ""Casino Boogie""?",The Rolling Stones,"['The Beatles', 'The Who', 'Led Zeppelin']",music
+3,"Która wytwórnia muzyczna wydała utwór ""Theme from Mahogany""?",Motown,"['Atlantic Records', 'Columbia Records', 'Stax Records']",music
+4,"Przez jaką wytwórnię muzyczną wydany został album ""Horrorscope""?",Megaforce Records,"['Nuclear Blast', 'Roadrunner Records', 'Earache Records']",music
+5,W której wytwórni muzycznej wydaje zespół The Bunny the Bear?,Victory Records,"['Rise Records', 'Fearless Records', 'Equal Vision Records']",music
+6,Gdzie powstał zespół Fantômas?,Kalifornia,"['Nowy Jork', 'Londyn', 'Seattle']",music
+7,Kto sprzedał więcej płyt: NSYNC czy Backstreet Boys?,Backstreet Boys,"['NSYNC', 'New Kids on the Block', 'Westlife']",music
+8,Ile albumów studyjnych wydała Taylor Swift w 2020 roku?,2,"['1', '3', '4']",music
+9,"Który artysta nagrał album ""Physical Graffiti"", sklasyfikowany przez magazyn Rolling Stone na 70. miejscu listy najlepszych płyt wszech czasów?",Led Zeppelin,"['The Who', 'The Beatles', 'The Rolling Stones']",music
+0,"Jakiego gatunku muzycznego jest utwór ""Maske in Blau""?",operetka,"['jazz', 'opera', 'symfonia']",musicals-and-theatres
+1,Kto ustanowił Międzynarodowy Dzień Tańca?,International Dance Council,"['World Dance Alliance', 'International Federation of Dance', 'Global Dance Association']",musicals-and-theatres
+2,W jakim mieście odbywa się festiwal Klein Karoo Nasionale Kunstefees?,Oudtshoorn,"['Kapsztad', 'Johannesburg', 'Pretoria']",musicals-and-theatres
+3,"W jakim kraju powstał spektakl ""Mi Minör""?",Turcja,"['Grecja', 'Iran', 'Egipt']",musicals-and-theatres
+4,"Kto napisał tekst do utworu ""If I Were a Rich Man""?",Sheldon Harnick,"['Stephen Sondheim', 'Andrew Lloyd Webber', 'Oscar Hammerstein II']",musicals-and-theatres
+5,"Kto skomponował muzykę do musicalu ""Finian's Rainbow""?",Burton Lane,"['Cole Porter', 'George Gershwin', 'Richard Rodgers']",musicals-and-theatres
+6,"Gdzie w musicalu ""West Side Story"" ginie Tony?",na środku placu zabaw,"['na schodach przeciwpożarowych budynku', 'w zaułku za apteką', 'na schodach kościoła']",musicals-and-theatres
+7,"Kto skomponował muzykę do musicalu ""The Sound of Music""?",Richard Rodgers,"['Andrew Lloyd Webber', 'Stephen Sondheim', 'Leonard Bernstein']",musicals-and-theatres
+8,"Kto śpiewa utwór ""Gary, Indiana"" w musicalu ""The Music Man""?",Winthrop,"['Harold Hill', 'Marian Paroo', 'Marcellus Washburn']",musicals-and-theatres
+9,"Kto zagrał postać Alany Beck w musicalu ""Dear Evan Hansen""?",Kristolyn Lloyd,"['Laura Dreyfuss', 'Rachel Bay Jones', 'Jennifer Laura Thompson']",musicals-and-theatres
+0,Kto jest właścicielem kanału TVP Sport?,Telewizja Polska,"['Polsat', 'TVN', 'Canal+']",television
+1,W którym sitcomie stacji BBC One najmłodsza członkini zespołu Spice Girls pojawiała się regularnie w obsadzie?,Absolutely Fabulous,"['The Office', 'Fawlty Towers', 'Keeping Up Appearances']",television
+2,Kto prowadził galę wręczenia Oscarów w 2018 roku?,Jimmy Kimmel,"['Chris Rock', 'Neil Patrick Harris', 'Ellen DeGeneres']",television
+3,"Kto wykonał utwór przewodni do serialu ""The Dukes of Hazzard""?",Waylon Jennings,"['Willie Nelson', 'Johnny Cash', 'Merle Haggard']",television
+4,"Jaki gatunek tuńczyka jest poławiany w programie ""Wicked Tuna""?",Tuńczyk błękitnopłetwy,"['Tuńczyk żółtopłetwy', 'Tuńczyk wielkooki', 'Tuńczyk pasiasty']",television
+5,"Kto wciela się w postać Marty'ego Deeksa w serialu ""NCIS: Los Angeles""?",Eric Christian Olsen,"[""Chris O'Donnell"", 'LL Cool J', 'Barrett Foa']",television
+6,"Kto zwyciężył w finale programu ""America's Got Talent"" w 2017 roku?",Darci Lynne Farmer,"['Grace VanderWaal', 'Shin Lim', 'Preacher Lawson']",television
+7,"Jak ma na imię żona Ala Bundy'ego w popularnym sitcomie ""Married... with Children"" (Świat według Bundych)?",Peg,"['Pam', 'Gloria', 'Marcy']",television
+8,"Jak nazywa się teść Douga Heffernana, który mieszka w piwnicy domu Heffernanów w serialu ""The King of Queens""?",Arthur,"['John', 'Herman', 'Marvin']",television
+9,"Jaki jest górny limit kwoty sporu w programie sądowym ""Sędzia Judy""?",5000 dolarów,"['4000 dolarów', '3000 dolarów', '2000 dolarów']",television
+0,"Która z wymienionych postaci nie jest grywalnym bohaterem w ""Left 4 Dead""?",Nick,"['Louis', 'Zoey', 'Bill']",video-games
+1,"W której grze z serii ""Mortal Kombat"" nie pojawiają się grywalne postacie cyborgów Cyrax i Sektor z klanu Lin Kuei?",Mortal Kombat 11,"['Mortal Kombat 3', 'Mortal Kombat Gold', 'Mortal Kombat Deadly Alliance']",video-games
+2,"Ile gier liczy seria ""Shenmue""?",3,"['2', '4', '5']",video-games
+3,"W której grze wyścigowej po raz pierwszy pojawiła się postać, w której kocha się Amy Rose?",Rad Mobile,"['Sonic the Hedgehog', 'Sonic Drift', 'Sega Rally Championship']",video-games
+4,Który Pokémon znajduje się na dziesiątym miejscu w Pokédexie?,Caterpie,"['Metapod', 'Bulbasaur', 'Pikachu']",video-games
+5,W której serii gier wideo występuje postać o imieniu Master Chief?,Halo,"['Gears of War', 'Call of Duty', 'Mass Effect']",video-games
+6,"Kto jest głównym bohaterem serii gier ""Shenmue""?",Ryo Hazuki,"['Lan Di', 'Kazuma Kiryu', 'Sonic the Hedgehog']",video-games
+7,"Która część serii „SSX” była pierwszą, która oferowała coś więcej niż tylko tryb dla pojedynczego gracza?",SSX 3,"['SSX', 'SSX Tricky', 'SSX on Tour']",video-games
+8,"Która postać z serii gier ""Mario"" nosi żółtą czapkę i nie jest głównym bohaterem?",Wario,"['Waluigi', 'Bowser', 'Donkey Kong']",video-games
+9,Która konsola do gier wideo była pierwszą wyprodukowaną?,Odyssey,"['Atari 2600', 'Pong', 'Nintendo Entertainment System']",video-games
+0,"Kto jest główną postacią na kasecie VHS dołączonej do gry planszowej ""Nightmare""?",The Gatekeeper,"['The Kryptkeeper', 'The Monster', 'The Nightmare']",board-games
+1,Kto założył wydawnictwo Chaosium?,Greg Stafford,"['Gary Gygax', 'Dave Arneson', 'Sandy Petersen']",board-games
+2,"Która firma produkuje grę planszową ""Mille Bornes""?",Parker Brothers,"['Milton Bradley', 'Ravensburger', 'Mattel']",board-games
+3,"Która firma produkuje grę ""Blood Bowl""?",Games Workshop,"['Wizards of the Coast', 'Fantasy Flight Games', 'Hasbro']",board-games
+4,"W jakim języku napisano zasady gry ""Uno""?",angielski,"['hiszpański', 'francuski', 'niemiecki']",board-games
+5,W którym kraju wymyślono grę w chińskie warcaby?,Niemcy,"['Chiny', 'Japonia', 'Stany Zjednoczone']",board-games
+6,"Co oznacza szachowy termin ""zugzwang""?","Sytuację, w której każdy możliwy ruch pogarsza pozycję zawodnika","['Bardzo szybkie wykonanie ruchu', 'Kończący się czas na zegarze', 'Sytuację, w której zawodnikowi pozostało bardzo mało czasu na zegarze']",board-games
+7,Ile kart znajduje się w tradycyjnej talii?,52,"['10', '50', '100']",board-games
+8,"W brydżu sportowym, jaki rodzaj ręki nazywany jest ""yarborough""?",Ręka nieposiadająca ani jednego punktu honory,"['Ręka zawierająca 4 walety', 'Ręka składająca się z kart tylko jednego koloru', 'Ręka zawierająca 4 damy i 4 króle']",board-games
+9,Ilu graczy bierze zazwyczaj udział w partii klasycznego mahjonga?,4,"['8', '6', '3']",board-games
+0,"Która rzeka, będąca największą rzeką świata pod względem przepływu wody, nie posiada na całej swojej długości ani jednego mostu?",Amazonka,"['Nil', 'Jangcy', 'Missisipi']",science-and-nature
+1,Gdzie w ludzkim ciele znajdują się pęcherzyki płucne?,miąższ płuc,"['tkanka wątroby', 'kora mózgowa', 'rdzeń nerki']",science-and-nature
+2,Co jest skutkiem nachylenia osi obrotu Ziemi?,"wiosna, lato, jesień, zima","['śmierć i zniszczenie', 'Słońce', 'stopnie Celsjusza']",science-and-nature
+3,"Mejoza to rodzaj podziału komórkowego, w wyniku którego powstają:",komórki haploidalne,"['wierzba migdałowa', 'zwierzęta', 'gwałtowna ekspansja']",science-and-nature
+4,Co utrudnia naturalne chłodzenie ludzkiego ciała?,wysoka wilgotność,"['śnieg', 'upał lub mróz', 'lód']",science-and-nature
+5,"W trakcie wypadku samochodowego pasy bezpieczeństwa zapobiegają urazom, działając siłą:",w kierunku przeciwnym do ruchu pasażera,"['mniejszą niż siła poruszającego się pasażera', 'większą niż siła poruszającego się samochodu', 'w tym samym kierunku, w którym porusza się samochód']",science-and-nature
+6,Która z poniższych cech u ludzi NIE jest dziedziczna?,długie włosy,"['niebieskie oczy', 'długie rzęsy', 'dołeczki w policzkach']",science-and-nature
+7,"Które z poniższych wyjaśnień najlepiej opisuje, w jaki sposób łodygi transportują wodę do pozostałych części rośliny?",poprzez system rurek,"['za pomocą związku chemicznego zwanego chlorofilem', 'poprzez fotosyntezę', 'poprzez przekształcanie wody w pokarm']",science-and-nature
+8,"Pestycydy dostają się do wód Everglades, dziesiątkując populacje ryb, płazów i ptaków, które stanowią główne źródło pożywienia aligatorów. Jaka zmiana najprawdopodobniej zajdzie w populacji aligatorów?",wzrost agresji między osobnikami,"['wzrost wskaźnika rozrodczości', 'spadek liczby zgonów aligatorów', 'spadek liczby migrujących aligatorów']",science-and-nature
+9,Który produkt spożywczy nie został poprawnie przypisany do swojego miejsca pochodzenia?,Brzoskwinia - Peru,"['Szpinak - Iran', 'Grejpfrut - Barbados', 'Borówka amerykańska - Ameryka Północna']",science-and-nature
+0,Jak nazywa się czwarta warstwa modelu ISO/OSI?,Transportowa,"['Sesji', 'Łącza danych', 'Sieciowa']",computers
+1,Kto jest właścicielem serwisu BookFinder.com?,AbeBooks,"['Barnes & Noble', 'eBay', 'Google']",computers
+2,"Kto jest właścicielem ""The Echo Nest""?",Spotify,"['Apple', 'Google', 'Pandora']",computers
+3,Kto jest właścicielem Google Image Labeler?,Google,"['Microsoft', 'Amazon', 'Facebook']",computers
+4,Kto założył Canadian Information Processing Society?,Calvin Gotlieb,"['Alan Turing', 'John von Neumann', 'Grace Hopper']",computers
+5,Kto stworzył wirtualną sieć lokalną (VLAN)?,W. David Sincoskie,"['Vint Cerf', 'Robert Metcalfe', 'Tim Berners-Lee']",computers
+6,W jakim mieście założono grupę hakerską Cult of the Dead Cow?,Lubbock,"['Austin', 'Houston', 'Dallas']",computers
+7,W którym mieście założono firmę Daisy Systems?,Mountain View,"['Palo Alto', 'Sunnyvale', 'Cupertino']",computers
+8,Które polecenie służy do tworzenia dowiązań do plików w systemie Unix?,Polecenie ln,"['Polecenie cp', 'Polecenie mv', 'Polecenie mk']",computers
+9,Jaki typ jednorazowego hasła (OTP) zmienia się po określonym czasie?,czasowe (time-synchronized),"['zdarzeniowe (event-based)', 'wyzwanie-odpowiedź (challenge-response)', 'hasło statyczne (static-password)']",computers
+0,W rozkładzie normalnym 95% danych mieści się w zakresie ilu odchyleń standardowych od średniej?,2,"['1', '3', '4']",mathematics
+1,Jak brzmi pierwsze imię matematyka Eulera?,Leonhard,"['Lionel', 'Andrin', 'Ajan']",mathematics
+2,Jaki zawód wykonywał Alfred Brauer?,matematyk,"['filozof', 'fizyk teoretyczny', 'biolog']",mathematics
+3,Jak nazywamy ostrosłup o podstawie trójkąta?,czworościan,"['sześcian', 'ośmiościan', 'dwunastościan']",mathematics
+4,Jakie narzędzie będzie najbardziej przydatne do obliczenia objętości szklanego graniastosłupa?,linijka,"['waga', 'woltomierz', 'termometr']",mathematics
+5,"Jaki jest kolejny element ciągu: XX, XXXX, XXXXXX, ...?",XXXXXXXX,"['XXXXXXX', 'XXXXXXXXX', 'XXXXXXXXXX']",mathematics
+6,"Losujemy dziewięciocyfrową liczbę. Jakie jest prawdopodobieństwo, że będzie to twój numer Social Security w USA?",1 do 1 000 000 000,"['1 do 9', '9 do 1 000 000 000', '1 do 9 000 000 000']",mathematics
+7,"Jeśli Joe miał 900 dolarów oszczędności życia i kupił lodówkę za 600 dolarów, ile pieniędzy mu zostało?",300 dolarów,"['200 dolarów', '350 dolarów', '400 dolarów']",mathematics
+8,"Mój wnuk ma tyle dni, ile mój syn tygodni, a mój wnuk ma tyle miesięcy, ile ja mam lat. Jeśli suma lat moich, mojego syna i mojego wnuka wynosi 120, to ile mam lat?",72,"['65', '78', '84']",mathematics
+9,"Co oznacza, że matematyk posiada liczbę Erdősa równą 2?","Matematyk napisał pracę naukową z kimś, kto napisał pracę naukową z Paulem Erdősem.","['Matematyk był uczniem ucznia Paula Erdősa.', 'Matematyk był uczniem Paula Erdősa.', 'Matematyk napisał pracę naukową z Paulem Erdősem.']",mathematics
+0,Kto w mitologii greckiej zabił Achillesa?,Parys,"['Hektor', 'Helena', 'Perykles']",mythology
+1,Za kogo wyszła Tyro?,Syzyf,"['Jazon', 'Bellerofont', 'Perseusz']",mythology
+2,Z kim ożenił się Amfitrion?,Alkmene,"['Megara', 'Dejanira', 'Io']",mythology
+3,Żoną kogo była Hekabe?,Priam,"['Agamemnon', 'Hektor', 'Parys']",mythology
+4,Kto jest dzieckiem Ćitrangady?,Babruvahana,"['Abhimanyu', 'Aravan', 'Srutarvan']",mythology
+5,Gdzie znajdowała się wyrocznia Apollina?,Delfy,"['Olimpia', 'Ateny', 'Efez']",mythology
+6,Kto był matką Marii?,Święta Anna,"['Święta Elżbieta', 'Maria Magdalena', 'Salome']",mythology
+7,Dlaczego według mitologii Artemida przemieniła myśliwego Akteona w jelenia?,Ponieważ podglądał ją podczas kąpieli i zobaczył nagą.,"['Ponieważ ukradł jej łuk.', 'Ponieważ zabił świętego jelenia Artemidy.', 'Ponieważ odmówił zbudowania jej świątyni.']",mythology
+8,Która celtycka bogini była przedstawiana pod postacią niedźwiedzicy?,Artio,"['Dewi', 'Berecyntia', 'Avalloc']",mythology
+9,"Termin ""sirena"" odnosi się do mitycznego stworzenia, będącego hybrydą kobiety i zwierzęcia, znanego w języku polskim jako:",Syrena,"['Grendel', 'Wampir', 'Mantykora']",mythology
+0,Gdzie znajduje się stadion Kras Stadion?,Volendam,"['Amsterdam', 'Rotterdam', 'Utrecht']",sports
+1,Ile tytułów mistrza świata w piłce nożnej ma na koncie reprezentacja Brazylii?,5,"['3', '4', '6']",sports
+2,Który mistrz świata wagi ciężkiej w boksie odmówił służby w armii amerykańskiej po otrzymaniu powołania?,Muhammad Ali,"['Mike Tyson', 'Joe Frazier', 'George Foreman']",sports
+3,Kto zdobył więcej tytułów Ligi Mistrzów UEFA: Lionel Messi czy Cristiano Ronaldo?,Cristiano Ronaldo,"['Lionel Messi', 'Obaj zdobyli tyle samo tytułów', 'Żaden z nich nie wygrał tych rozgrywek']",sports
+4,"Kto jest najmłodszym golfistą w historii, który dotarł do pierwszego miejsca w światowym rankingu?",Tiger Woods,"['Rory McIlroy', 'Jordan Spieth', 'Jon Rahm']",sports
+5,"Kto był rozgrywającym drużyny, która wygrała Super Bowl LIII?",Tom Brady,"['Peyton Manning', 'Drew Brees', 'Aaron Rodgers']",sports
+6,Który rozgrywający poprowadził drużynę Auburn Tigers do mistrzostwa NCAA w sezonie 2010-11?,Cam Newton,"['Tim Tebow', 'Johnny Manziel', 'Marcus Mariota']",sports
+7,Kto wygrał Mistrzostwa Świata w Piłce Nożnej w 2006 roku?,Włochy,"['Francja', 'Niemcy', 'Brazylia']",sports
+8,W którym roku Paul Bryant objął stanowisko głównego trenera drużyny University of Alabama?,1958,"['1973', '1966', '1956']",sports
+9,"Z którego miasta pochodziła drużyna, która wygrała pierwszą edycję Little League World Series?","Williamsport, Pensylwania","['Morrisville, Pensylwania', 'Tajpej, Tajwan', 'Gary, Pensylwania']",sports
+0,W jakim kraju znajduje się główny dworzec kolejowy w Kolonii?,Niemcy,"['Francja', 'Austria', 'Szwajcaria']",geography
+1,Jakie jest miasto stołeczne okręgu Nordland?,Bodø,"['Tromsø', 'Narvik', 'Mo i Rana']",geography
+2,Gdzie znajduje się pasmo górskie Santa Rosa Range?,Nevada,"['Kalifornia', 'Arizona', 'Utah']",geography
+3,Które miasto w stanie Oregon jest najludniejsze?,Portland,"['Salem', 'Eugene', 'Gresham']",geography
+4,Który ocean na Ziemi jest największy?,Ocean Spokojny,"['Ocean Atlantycki', 'Ocean Indyjski', 'Ocean Arktyczny']",geography
+5,"Jaka jest najdłuższa rzeka w Afryce, która przepływa przez Egipt?",Nil,"['Kongo', 'Niger', 'Zambezi']",geography
+6,Jakie jest największe miasto w Kanadzie?,Toronto,"['Montreal', 'Vancouver', 'Ottawa']",geography
+7,Które miasto jest największym miastem w Kanadzie?,Toronto,"['Montreal', 'Vancouver', 'Ottawa']",geography
+8,Gdzie zaczyna się i kończy trasa Route 66?,"Chicago, Illinois","['Nowy Jork, Nowy Jork', 'Waszyngton, D.C.', 'San Francisco, Kalifornia']",geography
+9,Która parafia na Jamajce jest najmniejsza?,Kingston Parish,"['Saint Andrew Parish', 'Saint Thomas Parish', 'Portland Parish']",geography
+0,Kto był żoną Salmona?,Rachab,"['Batszeba', 'Naama', 'Abiszag']",history
+1,Z kim ożenił się Nicefor Bryennios Młodszy?,Anna Komnena,"['Teodora', 'Irena Dukaina', 'Zoe Porfirogenetka']",history
+2,Kto założył United States Coast Guard (Amerykańską Straż Wybrzeża)?,Alexander Hamilton,"['George Washington', 'Thomas Jefferson', 'Benjamin Franklin']",history
+3,Kto założył ród Hohenbergów?,"Zofia, księżna von Hohenberg","['Maria Antonina', 'Cesarzowa Elżbieta Bawarska', 'Cesarzowa Zyta Burbon-Parmeńska']",history
+4,"Gdzie znajduje się miasto, w którym przeprowadzono ""Raid on Cherbourg"" (rajd na Cherbourg)?",Cherbourg-Octeville,"['Caen', 'Le Havre', 'Brest']",history
+5,Która strona poniosła większe straty w ludziach podczas wojny secesyjnej: Stany Zjednoczone czy Skonfederowane Stany Ameryki?,Armia Unii,"['Armia Konfederacji', 'Strony poniosły równe straty', 'Straty były znikome']",history
+6,Ile żon miał król Saul?,2,"['1', '3', '7']",history
+7,W którym roku Coventry stało się częścią hrabstwa West Midlands?,1974,"['1964', '1982', '1994']",history
+8,Kiedy miała miejsce pierwsza bitwa pod Panipatem?,21 kwietnia 1526,"['21 kwietnia 1556', '21 kwietnia 1561', '21 kwietnia 1529']",history
+9,"Kto ukłuł sformułowanie „wojna, która zakończy wszystkie wojny”?",H. G. Wells,"['Woodrow Wilson', 'Winston Churchill', 'David Lloyd George']",history
+0,W którym kraju znajduje się hala sportowa Pavelló de l'Espanya Industrial?,Hiszpania,"['Włochy', 'Francja', 'Portugalia']",art
+1,W jakim mieście zmarł Mykoła Pymonenko?,Kijów,"['Charków', 'Lwów', 'Odessa']",art
+2,W jakim mieście zmarła Barbara Hepworth?,St Ives,"['Londyn', 'Oksford', 'Bristol']",art
+3,Gdzie wykształcenie zdobył Robert Rauschenberg?,Black Mountain College,"['Bauhaus School', 'Royal College of Art', 'Ecole des Beaux-Arts']",art
+4,"Kto w 1616 roku namalował obraz ""Bankiet oficerów korpusu strzelców św. Jerzego""?",Frans Hals,"['Rembrandt van Rijn', 'Johannes Vermeer', 'Jan Steen']",art
+5,"Gdzie znajduje się ""Łuk Galiena""?",Porta Esquilina,"['Łuk Konstantyna', 'Łuk Septymiusza Sewera', 'Łuk Tytusa']",art
+6,"Gdzie znajduje się obraz ""Madonna Ansideich""?",National Gallery,"['Luwr', 'Galeria Uffizi', 'Muzeum Prado']",art
+7,Kto zaprojektował pomnik prezydentów na Mount Rushmore?,Gutzon Borglum,"['Augustus Saint-Gaudens', 'Daniel Chester French', 'Frederic Remington']",art
+8,"Gdzie znajduje się rzeźba ""Chłopiec dmący w róg"" włoskiego barokowego rzeźbiarza Pietro Taccy?",w Ermitażu w Petersburgu w Rosji,"['w Courtauld Institute of Art w Londynie w Wielkiej Brytanii', 'w National Gallery of Art w Waszyngtonie', 'w Art Gallery of the University of Rochester w Nowym Jorku']",art
+9,"Który ateński rzeźbiarz, pracujący niemal wyłącznie w brązie, jest twórcą klasycznego posągu ""Dyskobol""?",Myron,"['Poliklet', 'Fidiasz', 'Hezjod']",art
+0,Jaka jest naukowa nazwa lisa rudego?,Vulpes vulpes,"['Vulpes redus', 'Red fox', 'Vulpes vulpie']",animals
+1,Jaka jest średnia waga psa rasy beagle?,między 18 a 35 funtów,"['między 5 a 10 funtów', 'między 50 a 70 funtów', 'między 80 a 100 funtów']",animals
+2,"Które zwierzęta oddychają skrzelami w stadium larwalnym, a płucami jako dorosłe osobniki?",żaby,"['pasożyty', 'żółwie', 'ryby']",animals
+3,Czego używają choanocyty do wyłapywania cząsteczek pokarmu?,drobnych włosków,"['dużej jamy gębowej', 'hosty', 'kilku genów']",animals
+4,"Samice fok zazwyczaj co roku wracają na te same plaże, aby wydać na świat młode. Jak najprawdopodobniej zareagują foki, jeśli będą wielokrotnie niepokojone przez ludzi w tych miejscach?",Będą rodzić na innych plażach.,"['Zmienią ubarwienie.', 'Będą rodzić więcej młodych.', 'Będą częściej polować na pożywienie.']",animals
+5,Dlaczego psy posiadają większość cech swoich rodziców?,Dziedziczą je po swoich rodzicach.,"['Żyją w tym samym środowisku co ich rodzice.', 'Uczą się ich, obserwując swoich rodziców.', 'Jedzą ten sam pokarm co ich rodzice.']",animals
+6,Na którym etapie cyklu rozwojowego owada samica składa jaja?,dorosłym,"['nimfy', 'larwy', 'poczwarki']",animals
+7,"Niektóre rekiny muszą stale pływać, aby przeżyć; jaki jest fizjologiczny powód tego zjawiska?","Niektóre rekiny utraciły zdolność pompowania wody przez skrzela, więc muszą być w ruchu, aby oddychać i przeżyć","['Niektóre rekiny są pożądanymi żywicielami dla małych pasożytów i nieustannie pływają, aby od nich uciec.', 'Rekiny to bardzo lękliwe i łatwo pobudliwe zwierzęta, które nie potrafią utrzymać się w jednym miejscu przez więcej niż kilka sekund.', 'Rekiny to zwierzęta zmiennocieplne; jeśli przestaną się ruszać, temperatura ich ciała spadnie na tyle, że dojdzie do śmiertelnej hipotermii.']",animals
+8,Jak długo trwa ciąża u żyrafy?,14-15 miesięcy,"['18-20 miesięcy', '10 miesięcy', '9 miesięcy']",animals
+9,"Jaka potoczna nazwa odnosi się do owadów z podrodziny Triatominae, występujących głównie na obu kontynentach amerykańskich?",pluskwiaki całujące,"['pluskwiaki lizakowe', 'pluskwiaki mikrofonowe', 'pluskwiaki śliczne']",animals
+0,Kto jest właścicielem firmy przewozowej First Leeds?,FirstGroup plc,"['Arriva', 'Stagecoach Group', 'National Express']",vehicles
+1,Która firma produkuje model Fiat Zero?,Fiat,"['Lancia', 'Alfa Romeo', 'Ferrari']",vehicles
+2,Która firma produkuje samolot P-750 XSTOL?,Pacific Aerospace,"['Cessna', 'Pilatus Aircraft', 'Beechcraft']",vehicles
+3,"Która firma wyprodukowała model ""Porsche 908""?",Porsche,"['Ferrari', 'Lamborghini', 'Mercedes-Benz']",vehicles
+4,Która firma produkuje motocykl Yamaha RX-Z?,Yamaha Motor Company,"['Honda', 'Suzuki', 'Kawasaki']",vehicles
+5,Która firma produkuje szybowiec ASK 18?,Alexander Schleicher GmbH & Co,"['Grob Aircraft', 'DG Flugzeugbau', 'Schempp-Hirth']",vehicles
+6,Która firma produkuje Smith & Wesson Model 610?,Smith & Wesson,"['Colt', 'Ruger', 'Beretta']",vehicles
+7,W którym kraju zaprojektowano karabinek AK-107?,Rosja,"['Chiny', 'Ukraina', 'Niemcy']",vehicles
+8,W którym kraju zaprojektowano karabinek CZ-805 BREN?,Czechy,"['Austria', 'Niemcy', 'Polska']",vehicles
+9,"Co było szczególnego w statku ""Calypso"", używanym przez Jacques'a-Yvesa Cousteau, a zbudowanym pierwotnie dla brytyjskiej marynarki wojennej?",Był wyposażony jako mobilne laboratorium do badań terenowych,"['Zatonął w tajemniczych okolicznościach i nigdy go nie odnaleziono', 'Cousteau odziedziczył go w spadku', 'Posiadał 38 dział']",vehicles
+0,W jakim kraju działa operator telekomunikacyjny Malitel?,Mali,"['Malawi', 'Malezja', 'Malta']",gadgets
+1,Do kogo należy marka Hublot?,LVMH,"['Richemont', 'Kering', 'Swatch Group']",gadgets
+2,Kto jest właścicielem firmy Omega SA?,The Swatch Group,"['Richemont', 'LVMH', 'Rolex SA']",gadgets
+3,"Która firma produkuje smartfon ""Samsung Galaxy Gio""?",Samsung Electronics,"['LG Electronics', 'Sony Mobile', 'HTC Corporation']",gadgets
+4,"Która firma produkuje aparat ""Leica M1""?",Leica Camera,"['Nikon', 'Canon', 'Olympus']",gadgets
+5,"Która firma produkuje aparat ""Canon EOS 1100D""?",Canon Inc.,"['Nikon Corporation', 'Sony Corporation', 'Pentax Corporation']",gadgets
+6,Która firma wyprodukowała aparat „Canon Digital IXUS 430”?,Canon Inc.,"['Nikon', 'Sony', 'Fujifilm']",gadgets
+7,"Która firma produkuje model ""Olympus E-620""?",Olympus,"['Canon', 'Nikon', 'Panasonic']",gadgets
+8,W jakiej miejscowości założono firmę TAG Heuer?,Saint-Imier,"['Genewa', 'Zurych', 'Berno']",gadgets
+9,W którym roku wynaleziono pierwszy domowy test ciążowy?,1968,"['1958', '1978', '1985']",gadgets
+0,"Kto stworzył serial animowany ""The Huckleberry Hound Show""?",William Hanna,"['Chuck Jones', 'Tex Avery', 'Walter Lantz']",cartoons-and-animations
+1,"W którym kraju powstał serial animowany ""Ruby Gloom""?",Kanada,"['Stany Zjednoczone', 'Wielka Brytania', 'Australia']",cartoons-and-animations
+2,"Kiedy zakończyła się emisja serialu ""The Marvelous Misadventures of Flapjack"" (Niezwykłe przypadki Flapjacka)?",30 sierpnia 2010,"['30 sierpnia 2009', '30 sierpnia 2011', '30 sierpnia 2012']",cartoons-and-animations
+3,"Której postaci użycza głosu Sarah Chalke w serialu ""Rick and Morty""?",Beth Smith,"['Summer Smith', 'Jessica', 'Birdperson']",cartoons-and-animations
+4,"Kiedy miała miejsce pierwsza emisja ""A Charlie Brown Christmas""?",9 grudnia 1965,"['9 grudnia 1964', '9 grudnia 1966', '9 grudnia 1967']",cartoons-and-animations
+5,"Kto jest służalczym asystentem pana Burnsa w serialu ""Simpsonowie""?",Waylon Smithers,"['Ned Flanders', 'Moe Szyslak', 'Lenny Leonard']",cartoons-and-animations
+6,Kto użycza głosu postaci Lois Griffin?,Alex Borstein,"['Mila Kunis', 'Jennifer Tilly', 'Seth MacFarlane']",cartoons-and-animations
+7,"W jakiego prezydenta Stanów Zjednoczonych wcielił się głosowo Ben Stiller w animowanym serialu ""Liberty's Kids""?",Thomas Jefferson,"['Żaden z nich', 'John Adams', 'Abraham Lincoln']",cartoons-and-animations
+8,"W odcinku ""Głowa rodziny"" (Family Guy) zatytułowanym ""Lois Kills Stewie"", kogo Stewie bierze pomyłkowo za Stana Smitha z serialu ""Amerykański tata!"" (American Dad!)?",Joe Swanson,"['Glen Quagmire', 'Chris Griffin', 'Brian Griffin']",cartoons-and-animations
+9,"W odcinku ""Slave Island"" serialu ""X-Men"", który bohater udaje zdradę swoich przyjaciół, aby im pomóc?",Gambit,"['Mystique', 'Storm', 'Sunfire']",cartoons-and-animations
